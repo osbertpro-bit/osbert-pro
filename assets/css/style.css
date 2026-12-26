@@ -566,3 +566,7 @@
 .service-page-footer{border-top:1px solid var(--line);padding:24px 5.5%;display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px;color:var(--muted);font-size:12px}
 .service-page-footer a:hover{color:var(--lime)}
 @media(max-width:650px){.service-detail{padding-top:30px}.service-detail-grid{grid-template-columns:1fr}.service-detail-hero{padding:20px 0 36px}.service-detail-actions .button{width:100%;justify-content:center}}
+
+/* Supporting details for footer service navigation and proof context */
+.footer-subheading{margin-top:22px!important;padding-top:16px;border-top:1px solid var(--line)}
+.proof-disclaimer{max-width:860px;margin:18px auto 0;color:var(--muted);font-size:11px;line-height:1.7}
