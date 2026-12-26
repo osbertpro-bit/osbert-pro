@@ -539,3 +539,30 @@
 @media(max-width:760px){
  :root[data-theme="light"] .nav-links{background:#fff;border-bottom-color:var(--line);box-shadow:0 14px 25px #17201b0c}
 }
+
+/* Service detail pages: shared portfolio visual language */
+.service-detail{max-width:1180px;margin:0 auto;padding:54px 5.5% 90px}
+.service-breadcrumb{display:flex;flex-wrap:wrap;gap:9px;color:var(--muted);font-size:12px;margin-bottom:34px}
+.service-breadcrumb a:hover{color:var(--lime)}
+.service-detail-hero{max-width:850px;padding:38px 0 48px}
+.service-detail-hero .eyebrow{margin-bottom:18px}
+.service-detail-hero h1{font:600 clamp(42px,6vw,76px)/1.02 'Space Grotesk',sans-serif;letter-spacing:-.055em;margin:0 0 22px}
+.service-detail-hero h1 em{font-style:normal;color:var(--lime)}
+.service-detail-lead{font-size:clamp(16px,2vw,19px);line-height:1.8;color:var(--muted);max-width:760px}
+.service-detail-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.service-detail-block{border-top:1px solid var(--line);padding:34px 0}
+.service-detail-block h2{font:600 clamp(27px,3vw,38px)/1.12 'Space Grotesk',sans-serif;letter-spacing:-.04em;margin:0 0 16px}
+.service-detail-block>p{color:var(--muted);line-height:1.8;max-width:780px}
+.service-detail-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.service-detail-card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:22px}
+.service-detail-card h3{font:600 18px 'Space Grotesk',sans-serif;margin:0 0 12px}
+.service-detail-card p,.service-detail-card li{color:var(--muted);font-size:14px;line-height:1.75}
+.service-detail-card ul,.service-detail-card ol{padding-left:20px;margin:0}
+.service-detail-card li+li{margin-top:7px}
+.service-detail-note{border-left:3px solid var(--lime);padding:14px 18px;background:var(--panel);color:var(--muted);line-height:1.7;border-radius:0 8px 8px 0}
+.service-detail-cta{margin-top:34px;padding:30px;border:1px solid var(--line);border-radius:14px;background:var(--panel)}
+.service-detail-cta h2{font:600 clamp(28px,4vw,42px)/1.1 'Space Grotesk',sans-serif;margin:0 0 12px}
+.service-detail-cta p{color:var(--muted);line-height:1.7;max-width:650px}
+.service-page-footer{border-top:1px solid var(--line);padding:24px 5.5%;display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px;color:var(--muted);font-size:12px}
+.service-page-footer a:hover{color:var(--lime)}
+@media(max-width:650px){.service-detail{padding-top:30px}.service-detail-grid{grid-template-columns:1fr}.service-detail-hero{padding:20px 0 36px}.service-detail-actions .button{width:100%;justify-content:center}}
